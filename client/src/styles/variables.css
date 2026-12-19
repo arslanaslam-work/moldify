@@ -1,0 +1,102 @@
+/* ==========================================================
+   MOLDIFY DESIGN SYSTEM — design tokens (Moldify's own UI)
+   Direction: premium, editorial, minimalist. Mostly ink-on-white
+   with soft neutral bands, one warm "clay" accent used sparingly.
+
+   NOTE: storefronts do NOT use these tokens. Each store gets its
+   own --sf-* variables from its design config (see utils/design.js).
+   ========================================================== */
+:root {
+  /* ---- Core palette ---- */
+  --color-ink: #121212;            /* headings, primary buttons */
+  --color-ink-soft: #2a2a2a;
+  --color-bg: #ffffff;
+  --color-bg-soft: #f4f3f0;        /* neutral bands & panels */
+  --color-bg-softer: #faf9f7;
+  --color-surface: #ffffff;
+  --color-border: #e7e5e0;
+  --color-border-strong: #cfccc5;
+  --color-text: #1b1b1b;
+  --color-text-muted: #6e6c67;
+  --color-text-subtle: #9a978f;
+  --color-text-inverse: #ffffff;
+
+  /* ---- Accent (clay) ---- */
+  --color-accent: #d4643a;
+  --color-accent-hover: #b8522c;
+  --color-accent-soft: #fbeee7;
+
+  /* ---- Dark sections ---- */
+  --color-dark: #111111;
+  --color-dark-surface: #1c1c1c;
+  --color-dark-border: #2e2e2e;
+  --color-dark-muted: #a3a09a;
+
+  /* ---- Aliases used by older components ---- */
+  --color-primary: var(--color-ink);
+  --color-primary-hover: #000000;
+  --color-primary-soft: var(--color-bg-soft);
+  --color-surface-muted: var(--color-bg-soft);
+
+  /* ---- Status ---- */
+  --color-success: #2f7d4f;
+  --color-success-soft: #e5f3ea;
+  --color-error: #b93a32;
+  --color-error-soft: #fbe7e5;
+  --color-warning: #a8701a;
+  --color-warning-soft: #fcf1dd;
+
+  /* ---- Typography ---- */
+  --font-display: 'Instrument Serif', 'Times New Roman', Georgia, serif;
+  --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.375rem;
+  --text-2xl: 1.75rem;
+  --text-3xl: clamp(2rem, 3.6vw, 2.75rem);
+  --text-4xl: clamp(2.5rem, 5vw, 3.75rem);
+  --text-5xl: clamp(2.75rem, 6.4vw, 5rem);
+
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+
+  /* ---- Spacing (4px scale) ---- */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+  --section-y: clamp(4.5rem, 9vw, 8rem);
+
+  /* ---- Shape & depth ---- */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-full: 999px;
+
+  --shadow-sm: 0 1px 2px rgba(18, 18, 18, 0.05);
+  --shadow-md: 0 8px 24px rgba(18, 18, 18, 0.07);
+  --shadow-lg: 0 24px 60px rgba(18, 18, 18, 0.12);
+
+  /* ---- Layout ---- */
+  --container-width: 1200px;
+  --navbar-height: 72px;
+  --sidebar-width: 248px;
+
+  /* ---- Motion ---- */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition: 180ms var(--ease);
+}

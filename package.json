@@ -1,0 +1,21 @@
+{
+  "name": "moldify",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Moldify \u2014 AI-powered website and e-commerce store builder for small businesses",
+  "scripts": {
+    "install:all": "npm install && npm install --prefix server && npm install --prefix client",
+    "dev": "concurrently -n api,web -c yellow,cyan \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "dev:server": "npm run dev --prefix server",
+    "dev:client": "npm run dev --prefix client",
+    "build": "npm run build --prefix client",
+    "start": "npm start --prefix server",
+    "render-build": "npm install --prefix server --omit=dev && npm install --prefix client --include=dev && npm run build --prefix client"
+  },
+  "devDependencies": {
+    "concurrently": "^10.1.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

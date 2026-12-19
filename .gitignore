@@ -1,0 +1,28 @@
+# Secrets: never upload these
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+client/dist/
+
+# Local image uploads (live site uses Cloudinary)
+server/uploads/
+uploads/
+
+# Logs and system files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Editor and test files
+.vscode/
+.idea/
+coverage/
+*.zip

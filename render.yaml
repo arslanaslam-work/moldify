@@ -1,0 +1,36 @@
+# Render Blueprint — one free web service serves the React app AND the API.
+# Render dashboard → New → Blueprint → pick this repo. Then fill in the
+# variables marked "sync: false" (secrets) in the service's Environment tab.
+services:
+  - type: web
+    name: moldify
+    runtime: node
+    plan: free
+    buildCommand: npm run render-build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: NODE_ENV
+        value: production
+      - key: MONGO_URI
+        sync: false # mongodb+srv://moldify_user:<password>@cluster0.ronwnb3.mongodb.net/moldify?retryWrites=true&w=majority
+      - key: JWT_SECRET
+        generateValue: true # Render creates a long random secret
+      - key: JWT_EXPIRES_IN
+        value: 7d
+      - key: CLIENT_URL
+        sync: false # your site address, e.g. https://moldify.onrender.com
+      - key: UPLOAD_PROVIDER
+        value: cloudinary
+      - key: CLOUDINARY_CLOUD_NAME
+        sync: false
+      - key: CLOUDINARY_API_KEY
+        sync: false
+      - key: CLOUDINARY_API_SECRET
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false # optional — without it the AI uses Moldify's design library
+      - key: AI_DAILY_LIMIT
+        value: "15"
