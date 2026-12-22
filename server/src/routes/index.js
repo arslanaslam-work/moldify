@@ -12,6 +12,7 @@ import designRoutes from './design.routes.js';
 import productRoutes from './product.routes.js';
 import orderRoutes from './order.routes.js';
 import dashboardRoutes from './dashboard.routes.js';
+import contactRoutes from './contact.routes.js';
 
 const router = Router();
 
@@ -26,5 +27,6 @@ router.use('/design', designRoutes); // design library, apply, customize
 router.use('/products', productRoutes); // the owner's catalogue + stock
 router.use('/orders', orderRoutes); // the owner's COD orders + custom requests
 router.use('/dashboard', dashboardRoutes); // business summary: sales, bestsellers, low stock
+router.use('/contact', contactRoutes); // landing footer contact requests
 
 export default router;

@@ -42,13 +42,13 @@ export default function LandingNavbar({ onLanding = true }) {
       <Button to="/login" variant="ghost">
         Log in
       </Button>
-      <Button to="/register">Get started</Button>
+      <Button to="/register">Get Started</Button>
     </>
   );
 
   return (
     <header className={`l-nav ${scrolled ? 'l-nav--scrolled' : ''}`}>
-      <div className="container l-nav__inner">
+      <div className="l-nav__inner">
         <Logo />
         <nav className="l-nav__links" aria-label="Main">
           {LINKS.map((l) => (
@@ -65,7 +65,7 @@ export default function LandingNavbar({ onLanding = true }) {
           aria-label={open ? 'Close menu' : 'Open menu'}
           aria-expanded={open}
         >
-          {open ? <X size={22} /> : <Menu size={22} />}
+          {open ? <X size={24} /> : <Menu size={24} />}
         </button>
       </div>
 
